@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "CHASM"
+dynamic = ["version"]
+description = "CHASM models cell heterogeneity and feature-level batch effects for multi-omics mosaic integration and imputation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT License"}
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "torch",
+    "scanpy",
+    "muon",
+    "mudata",
+    "anndata",
+    "transformers",
+    "tqdm",
+]
+
+maintainers = [
+  {name = "CHASM authors"}
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Developers",
+]
+
+[tool.hatch.version]
+path = "CHASM/__about__.py"
+
+[tool.hatch.version.raw-options]
+local_scheme = "no-local-version"
+
+[tool.hatch.build.targets.sdist]
+only-packages = true
+include = ["CHASM"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["CHASM"]

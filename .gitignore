@@ -1,0 +1,58 @@
+# Local inputs and baseline checkouts
+/data/
+/envs/
+**/raw_data/
+**/checkpoints/
+**/.ipynb_checkpoints/
+.env
+.env.*
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+# Downloaded and generated artifacts
+*.csv
+*.tsv
+*.xlsx
+*.h5
+*.h5ad
+*.h5mu
+*.npz
+*.npy
+*.mtx
+*.pkl
+*.dill
+*.pt
+*.pth
+*.rds
+*.RDS
+*.log
+*.out
+*.pid
+*.gz
+*.tar
+*.zip
+*.png
+*.pdf
+*.svg
+*.eps
+
+# Generated results and notebook working inputs
+*.json
+*.txt
+*.vcf
+*.index
+*.data-00000-of-00001
+**/data/
+!**/requirements.txt
+
+# Generated gene annotation and download staging files
+*.gene_info
+*.tmp
+**/GSE305370_RAW/
+**/GSE305370/
+
+# Curated BMMC cell-type mappings used as evaluation inputs
+!/experiments/00_mosaic_integration/ablation/feature_graph/BMMC/summary/merge.csv
+!/experiments/00_mosaic_integration/ablation/batch_effect_structure/BMMC/summary/merge.csv

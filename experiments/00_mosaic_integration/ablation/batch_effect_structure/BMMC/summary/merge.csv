@@ -1,0 +1,49 @@
+subpopulation,population
+B1 B,B
+B1 B IGKC+,B
+B1 B IGKC-,B
+CD14+ Mono,Mono
+CD16+ Mono,Mono
+CD4+ T CD314+ CD45RA+,T
+CD4+ T activated,T
+CD4+ T activated integrinB7+,T
+CD4+ T naive,T
+CD8+ T,T
+CD8+ T CD49f+,T
+CD8+ T CD57+ CD45RA+,T
+CD8+ T CD57+ CD45RO+,T
+CD8+ T CD69+ CD45RA+,T
+CD8+ T CD69+ CD45RO+,T
+CD8+ T TIGIT+ CD45RA+,T
+CD8+ T TIGIT+ CD45RO+,T
+CD8+ T naive,T
+CD8+ T naive CD127+ CD26- CD101-,T
+Erythroblast,Blast
+G/M prog,Prog
+HSC,HSC
+ID2-hi myeloid prog,Prog
+ILC,ILC
+ILC1,ILC
+Lymph prog,Prog
+MAIT,T
+MK/E prog,Prog
+NK,NK
+NK CD158e1+,NK
+Naive CD20+ B,B
+Naive CD20+ B IGKC+,B
+Naive CD20+ B IGKC-,B
+Normoblast,Blast
+Plasma cell,Plasma
+Plasma cell IGKC+,Plasma
+Plasma cell IGKC-,Plasma
+Plasmablast IGKC+,Blast
+Plasmablast IGKC-,Blast
+Proerythroblast,Blast
+Reticulocyte,Reticulocyte
+T reg,T
+Transitional B,B
+cDC2,Dendritic
+dnT,T
+gdT CD158b+,T
+gdT TCRVD2+,T
+pDC,Dendritic
